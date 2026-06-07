@@ -1,0 +1,14 @@
+{
+  "total_studies": 21,
+  "included": 20,
+  "excluded_defects": 1,
+  "datasets": [
+    "CT_PRO11",
+    "CT_PRO4.16",
+    "CT_PRO5.3",
+    "CT_PRO5.4",
+    "CT_PRO5.5",
+    "CT_PRO6.2",
+    "CT_PRO7.4"
+  ]
+}

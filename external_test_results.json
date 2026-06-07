@@ -1,0 +1,262 @@
+[
+  {
+    "dataset": "CT_PRO11",
+    "study_id": "1.2.392.200036.9116.2.5.1.37.2418751697.1586579724.429457",
+    "gt": 0,
+    "pred": 1,
+    "prob": 0.6607,
+    "status": 200,
+    "elapsed": 10.0,
+    "raw": {
+      "prediction": "pathology",
+      "probability": 0.6607
+    }
+  },
+  {
+    "dataset": "CT_PRO4.16",
+    "study_id": "1.2.40.0.13.1.1.1.10.89.12.22.20171224072532058.40516",
+    "gt": 1,
+    "pred": 1,
+    "prob": 0.9406,
+    "status": 200,
+    "elapsed": 10.0,
+    "raw": {
+      "prediction": "pathology",
+      "probability": 0.9406
+    }
+  },
+  {
+    "dataset": "CT_PRO4.16",
+    "study_id": "1.2.40.0.13.1.1.1.10.89.12.24.20170827163627638.8757",
+    "gt": 0,
+    "pred": 1,
+    "prob": 0.6968,
+    "status": 200,
+    "elapsed": 10.0,
+    "raw": {
+      "prediction": "pathology",
+      "probability": 0.6968
+    }
+  },
+  {
+    "dataset": "CT_PRO4.16",
+    "study_id": "1.2.40.0.13.1.1.1.10.89.12.24.20180726052642312.58892",
+    "gt": 1,
+    "pred": 1,
+    "prob": 0.5956,
+    "status": 200,
+    "elapsed": 10.0,
+    "raw": {
+      "prediction": "pathology",
+      "probability": 0.5956
+    }
+  },
+  {
+    "dataset": "CT_PRO4.16",
+    "study_id": "1.2.40.0.13.1.1.1.10.89.12.25.20170627081745825.42877",
+    "gt": 0,
+    "pred": 1,
+    "prob": 0.9702,
+    "status": 200,
+    "elapsed": 10.0,
+    "raw": {
+      "prediction": "pathology",
+      "probability": 0.9702
+    }
+  },
+  {
+    "dataset": "CT_PRO5.3",
+    "study_id": "1.2.392.200036.9116.2.5.1.4.185408020.1568786399.806704",
+    "gt": 0,
+    "pred": 1,
+    "prob": 0.9981,
+    "status": 200,
+    "elapsed": 10.0,
+    "raw": {
+      "prediction": "pathology",
+      "probability": 0.9981
+    }
+  },
+  {
+    "dataset": "CT_PRO5.3",
+    "study_id": "1.2.392.200036.9116.2.5.1.53303.1163333657.1607902976.994217",
+    "gt": 1,
+    "pred": 1,
+    "prob": 0.9366,
+    "status": 200,
+    "elapsed": 10.0,
+    "raw": {
+      "prediction": "pathology",
+      "probability": 0.9366
+    }
+  },
+  {
+    "dataset": "CT_PRO5.3",
+    "study_id": "1.2.40.0.13.1.254908083357158106042717446434778752169",
+    "gt": 0,
+    "pred": 1,
+    "prob": 0.9848,
+    "status": 200,
+    "elapsed": 10.0,
+    "raw": {
+      "prediction": "pathology",
+      "probability": 0.9848
+    }
+  },
+  {
+    "dataset": "CT_PRO5.3",
+    "study_id": "1.2.40.0.13.1.336777627051743470628882044208782845067",
+    "gt": 1,
+    "pred": 1,
+    "prob": 0.9823,
+    "status": 200,
+    "elapsed": 10.0,
+    "raw": {
+      "prediction": "pathology",
+      "probability": 0.9823
+    }
+  },
+  {
+    "dataset": "CT_PRO5.4",
+    "study_id": "1.2.392.200036.9116.2.5.1.224.1278614100.1547022007.26474",
+    "gt": 0,
+    "pred": 1,
+    "prob": 0.9747,
+    "status": 200,
+    "elapsed": 10.0,
+    "raw": {
+      "prediction": "pathology",
+      "probability": 0.9747
+    }
+  },
+  {
+    "dataset": "CT_PRO5.4",
+    "study_id": "1.2.392.200036.9116.2.5.1.37.2426420172.1552285964.957107",
+    "gt": 1,
+    "pred": 1,
+    "prob": 0.9995,
+    "status": 200,
+    "elapsed": 10.0,
+    "raw": {
+      "prediction": "pathology",
+      "probability": 0.9995
+    }
+  },
+  {
+    "dataset": "CT_PRO5.4",
+    "study_id": "1.2.40.0.13.1.1.1.10.89.12.25.20170801090952527.59388",
+    "gt": 1,
+    "pred": 1,
+    "prob": 0.8782,
+    "status": 200,
+    "elapsed": 10.0,
+    "raw": {
+      "prediction": "pathology",
+      "probability": 0.8782
+    }
+  },
+  {
+    "dataset": "CT_PRO5.5",
+    "study_id": "1.2.392.200036.9116.2.5.1.224.1278614100.1547022007.26474",
+    "gt": 1,
+    "pred": 1,
+    "prob": 0.9747,
+    "status": 200,
+    "elapsed": 10.0,
+    "raw": {
+      "prediction": "pathology",
+      "probability": 0.9747
+    }
+  },
+  {
+    "dataset": "CT_PRO5.5",
+    "study_id": "1.2.392.200036.9116.2.5.1.37.2418739818.1544571583.289617",
+    "gt": 0,
+    "pred": 1,
+    "prob": 0.9757,
+    "status": 200,
+    "elapsed": 10.0,
+    "raw": {
+      "prediction": "pathology",
+      "probability": 0.9757
+    }
+  },
+  {
+    "dataset": "CT_PRO5.5",
+    "study_id": "1.2.40.0.13.1.1.1.10.89.12.25.20180606131005773.44102",
+    "gt": 0,
+    "pred": 1,
+    "prob": 0.997,
+    "status": 200,
+    "elapsed": 10.0,
+    "raw": {
+      "prediction": "pathology",
+      "probability": 0.997
+    }
+  },
+  {
+    "dataset": "CT_PRO6.2",
+    "study_id": "1.2.392.200036.9116.2.5.1.37.2418751697.1608367738.169723",
+    "gt": 1,
+    "pred": 1,
+    "prob": 0.983,
+    "status": 200,
+    "elapsed": 10.0,
+    "raw": {
+      "prediction": "pathology",
+      "probability": 0.983
+    }
+  },
+  {
+    "dataset": "CT_PRO7.4",
+    "study_id": "1.2.392.200036.9116.2.5.1.37.2417035112.1607583593.816346",
+    "gt": 0,
+    "pred": 1,
+    "prob": 0.9246,
+    "status": 200,
+    "elapsed": 10.0,
+    "raw": {
+      "prediction": "pathology",
+      "probability": 0.9246
+    }
+  },
+  {
+    "dataset": "CT_PRO7.4",
+    "study_id": "1.2.392.200036.9116.2.5.1.37.2420761267.1605238628.970216",
+    "gt": 1,
+    "pred": 1,
+    "prob": 0.9415,
+    "status": 200,
+    "elapsed": 10.0,
+    "raw": {
+      "prediction": "pathology",
+      "probability": 0.9415
+    }
+  },
+  {
+    "dataset": "CT_PRO7.4",
+    "study_id": "1.2.392.200036.9116.2.5.1.53303.1163333657.1607902976.994217",
+    "gt": 0,
+    "pred": 1,
+    "prob": 0.9366,
+    "status": 200,
+    "elapsed": 10.0,
+    "raw": {
+      "prediction": "pathology",
+      "probability": 0.9366
+    }
+  },
+  {
+    "dataset": "CT_PRO7.4",
+    "study_id": "1.2.40.0.13.1.187407690453630534076317849101628007920",
+    "gt": 0,
+    "pred": 1,
+    "prob": 0.9008,
+    "status": 200,
+    "elapsed": 10.0,
+    "raw": {
+      "prediction": "pathology",
+      "probability": 0.9008
+    }
+  }
+]
